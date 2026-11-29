@@ -1,0 +1,21 @@
+<dialog class="consult-dialog" id="consultation" aria-labelledby="consult-title">
+    <div class="dialoginner">
+        <button type="button" class="dialogclose" aria-label="Close consultation">×</button>
+        <h2 id="consult-title">Request a consultation</h2>
+        <p>Tell us a little about your business and what you need.</p>
+        <form id="quick-enquiry" method="post" data-download-form="consultation">
+            <label for="quick-name">Your name
+                <input id="quick-name" name="name" autocomplete="name" required placeholder="Full name">
+            </label>
+            <label for="quick-email">Work email
+                <input id="quick-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
+            </label>
+            <label for="quick-details">Project details
+                <textarea id="quick-details" name="details" rows="3" required placeholder="What would you like to solve?"></textarea>
+            </label>
+            <button class="button" type="submit" disabled>Download enquiry ↗</button>
+            <p role="status" id="quick-status">Preview only — no information is sent or stored.</p>
+        </form>
+        <a class="textlink" href="contact.html">Full contact page ↗</a>
+    </div>
+</dialog>

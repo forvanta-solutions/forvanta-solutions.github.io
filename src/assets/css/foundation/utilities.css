@@ -1,0 +1,60 @@
+/* Utilities — ordered cascade */
+body:not(.homepage) .cta {
+    background: var(--color-dark);
+    color: #ffffff;
+    border: 1px solid var(--color-dark-outline);
+    border-radius: var(--radius-2xl);
+    padding: 4.375rem 1.875rem;
+    margin-bottom: 3.75rem;
+}
+
+body:not(.homepage) .cta h2 {
+    color: #ffffff;
+}
+
+body:not(.homepage) .cta p {
+    color: var(--color-footer-muted);
+}
+
+body:not(.homepage) .cta .eyebrow {
+    color: var(--color-accent);
+}
+
+body:not(.homepage) .cta .button {
+    background: var(--color-accent);
+    color: var(--color-dark);
+    border-color: var(--color-accent);
+}
+
+@media (max-width: 45em) {
+    body:not(.homepage) .cta {
+        padding: 2.8125rem 1.25rem;
+        margin-bottom: 2.1875rem;
+        border-radius: 1.125rem;
+    }
+}
+
+html {
+    scroll-padding-top: 6.25rem;
+}
+
+/* Accessibility and narrow-screen safeguards */
+header :focus-visible,
+.dark-sheet :focus-visible,
+.heroouter :focus-visible,
+footer :focus-visible,
+.consult-dialog :focus-visible {
+    outline-color: var(--color-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}
+
+/* Skip link must appear above the fixed header. */
+.skip:focus { z-index: 110; }
+.button:disabled { opacity: .6; cursor: not-allowed; }
+.form-status { font-size: var(--text-sm); }

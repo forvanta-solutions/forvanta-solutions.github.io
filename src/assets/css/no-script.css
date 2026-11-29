@@ -1,0 +1,7 @@
+/* Mobile navigation remains visible without JavaScript. */
+@media (max-width: 45em) {
+    header.site-header { position: static; background: var(--color-dark); }
+    header.site-header .nav { height: auto; flex-wrap: wrap; padding-block: var(--space-3); }
+    header.site-header .menu { display: none; }
+    header.site-header nav { display: flex; position: static; width: 100%; }
+}

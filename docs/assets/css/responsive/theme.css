@@ -1,0 +1,160 @@
+/* Responsive Theme — ordered cascade */
+@media (max-width:45em) {
+    .shell {
+        width: calc(100% - 2rem);
+    }
+
+    .nav {
+        height: 4rem;
+    }
+
+    .nav nav {
+        background: var(--color-dark);
+        border-color: #ffffff24;
+    }
+
+    .nav nav a {
+        color: white;
+    }
+
+    .grovehero {
+        padding: 2.375rem 0 1.4375rem;
+    }
+
+    .grovehero h1 {
+        font-size: clamp(3rem,10vw,4.6rem);
+    }
+
+    .grovehero>p {
+        font-size: var(--text-body);
+    }
+
+    .announcement {
+        font-size: 0.625rem;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+        min-height: 0;
+    }
+
+    .dashside {
+        display: none;
+    }
+
+    .dashmain {
+        padding: 0.8125rem 0.625rem;
+    }
+
+    .dashheader h3 {
+        font-size: var(--text-lg);
+    }
+
+    .dashpill {
+        font-size: 0.5rem;
+    }
+
+    .metrics {
+        gap: 0.3125rem;
+    }
+
+    .metrics>div {
+        padding: 0.4375rem;
+    }
+
+    .metrics b {
+        font-size: var(--text-base);
+    }
+
+    .metrics small,.metrics span {
+        font-size: 0.5rem;
+    }
+
+    .dashchart {
+        padding: var(--space-2);
+    }
+
+    .floatcard {
+        display: none;
+    }
+
+    .dashwrap {
+        padding: 0.375rem 0.375rem 0;
+    }
+
+    .chartbody {
+        height: 5rem;
+    }
+
+    .axis {
+        line-height: 1.1875rem;
+    }
+
+    .chartbody svg {
+        background-size: 100% 1.25rem;
+    }
+
+    .industries>div {
+        font-size: var(--text-body);
+    }
+
+    .section {
+        padding: 2.875rem 0;
+    }
+
+    .choicebody,.bento,.grovestep,.faqs {
+        grid-template-columns: 1fr;
+        gap: var(--space-3);
+    }
+
+    .choicebody {
+        padding: 1.25rem;
+    }
+
+    .choicebody h3 {
+        font-size: 1.6875rem;
+    }
+
+    .choicevisual {
+        padding: var(--space-3);
+    }
+
+    .bentocard {
+        padding: 1.0625rem;
+    }
+
+    .bentocard .minidemo {
+        margin: 0;
+    }
+
+    .faqs {
+        gap: 1.25rem;
+    }
+
+    .tablist button {
+        padding: var(--space-2) var(--space-3);
+        font-size: 0.6875rem;
+    }
+
+    .grovehero .actions {
+        gap: 0.625rem;
+        margin-bottom: 1.5625rem;
+    }
+
+    .grovehero .secondary,.grovehero .button {
+        font-size: var(--text-xs);
+        padding: var(--space-3) 0.8125rem;
+    }
+
+    .cta {
+        padding: 2.5rem 1.25rem;
+    }
+
+    .subhero {
+        padding: 2.5rem 0 1.25rem;
+    }
+
+    .heroouter {
+        overflow: hidden;
+    }
+}

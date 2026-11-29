@@ -1,0 +1,79 @@
+[
+  {
+    "file": "index.html",
+    "slug": "index",
+    "title": "Software Solutions Company in Sri Lanka | Forvanta",
+    "description": "Forvanta provides custom software development, ERP, POS, CRM, business automation and IT consulting for businesses in Sri Lanka.",
+    "bodyClass": "homepage",
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Forvanta",
+      "description": "Software engineering and business software consulting in Sri Lanka.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Sri Lanka"
+      }
+    }
+  },
+  {
+    "file": "about.html",
+    "slug": "about",
+    "title": "About Forvanta | Software Engineering & IT Consulting Sri Lanka",
+    "description": "Discover Forvanta’s approach to business software, technology consulting, secure engineering and practical digital transformation in Sri Lanka.",
+    "bodyClass": "",
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Forvanta",
+      "description": "Software engineering and business software consulting in Sri Lanka.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Sri Lanka"
+      }
+    }
+  },
+  {
+    "file": "services.html",
+    "slug": "services",
+    "title": "ERP, POS & Custom Software Development Sri Lanka | Forvanta",
+    "description": "Explore ERP, HRM, payroll, POS, CRM, web and mobile apps, API integrations, cloud solutions and industry-specific software from Forvanta.",
+    "bodyClass": "",
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Business software development and consulting",
+      "provider": {
+        "@type": "Organization",
+        "name": "Forvanta"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Sri Lanka"
+      },
+      "serviceType": [
+        "Enterprise & operations",
+        "Customer & commerce",
+        "Custom applications",
+        "Industry-specific software"
+      ]
+    }
+  },
+  {
+    "file": "contact.html",
+    "slug": "contact",
+    "title": "Contact Forvanta | Software Consultation Sri Lanka",
+    "description": "Discuss your business software requirements with Forvanta. Prepare an enquiry for ERP, POS, custom applications, automation or IT consulting.",
+    "bodyClass": "",
+    "structuredData": {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Forvanta",
+      "description": "Software engineering and business software consulting in Sri Lanka.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "Sri Lanka"
+      }
+    }
+  }
+]

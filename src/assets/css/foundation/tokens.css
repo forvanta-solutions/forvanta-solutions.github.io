@@ -1,0 +1,64 @@
+/* Tokens — ordered cascade */
+/* Forvanta | Design tokens and cascade-compatible component styles.
+   Existing selectors and responsive cascade intentionally retained. */
+:root {
+    color-scheme: light;
+    --color-background: #f9faf7;
+    --color-surface: #fff;
+    --color-surface-muted: #f1f3ef;
+    --color-text: #111813;
+    --color-text-muted: #5f6961;
+    --color-primary: #087a45;
+    --color-accent: #35f58c;
+    --color-border: #e0e5df;
+    --color-dark: #050907;
+    --color-dark-secondary: #09241a;
+    --color-on-primary: #fff;
+    --color-dark-muted: #aebbb0;
+    --color-footer-muted: #b8c5bc;
+    --color-dark-border: #ffffff25;
+    --color-dark-outline: #26362b;
+    --color-demo-text: #e7f2e9;
+    --color-demo-border: #293b2f;
+    --color-demo-surface: #101713;
+    --color-dark-secondary-text: #c7cec4;
+    --color-on-accent: #141715;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-7: 3rem;
+    --space-8: 4rem;
+    --space-9: 6rem;
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-body: 0.9375rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+    --radius-xs: 0.25rem;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.25rem;
+    --radius-2xl: 1.5rem;
+    --radius-pill: 6.25rem;
+    --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+    /* Compatibility aliases for existing HTML and scripts. */
+    --bg: var(--color-background);
+    --panel: var(--color-surface);
+    --panel2: var(--color-surface-muted);
+    --fg: var(--color-text);
+    --muted: var(--color-text-muted);
+    --accent: var(--color-primary);
+    --accent2: var(--color-accent);
+    --line: var(--color-border);
+    --dark: var(--color-dark);
+    --dark2: var(--color-dark-secondary);
+    --button: var(--color-on-primary);
+}

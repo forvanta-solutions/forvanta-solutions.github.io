@@ -1,0 +1,76 @@
+/* Responsive Site — ordered cascade */
+@media (max-width:45em) {
+    header {
+        inset: 0.5rem 0 auto;
+    }
+
+    header .nav {
+        width: calc(100% - 1.5rem);
+        padding: 0 0.625rem;
+        height: 3.125rem;
+        background: #101712e8;
+    }
+
+    header .nav nav {
+        top: 3.25rem;
+        border-radius: 0.625rem;
+    }
+
+    .grovehero {
+        padding: 7.1875rem 0 4.6875rem;
+        min-height: 35.625rem;
+    }
+
+    .grovehero h1 {
+        font-size: clamp(3rem,10vw,4.5rem);
+    }
+
+    .section {
+        padding: var(--space-7) 0;
+    }
+
+    .showcase {
+        grid-template-columns: 1fr;
+        padding: 1.0625rem;
+    }
+
+    .showcase .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .showcase .dashside {
+        display: none;
+    }
+
+    .showcase .metrics span {
+        font-size: 0.4375rem;
+    }
+
+    .showcase .dashheader h3 {
+        font-size: var(--text-body);
+    }
+
+    .dark-sheet .bentocard {
+        padding: 0.9375rem;
+    }
+
+    .subhero {
+        padding-top: 6.25rem;
+    }
+
+    .light-sheet,.faq-sheet {
+        border-radius: 1.125rem;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .motion-ready [data-reveal] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+
+    .motion-ready .showcase .chartbody svg {
+        animation: none;
+    }
+}

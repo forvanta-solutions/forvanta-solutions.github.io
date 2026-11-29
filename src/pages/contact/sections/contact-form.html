@@ -1,0 +1,84 @@
+<section class="shell section compact contactgrid">
+
+    <!-- ==============================
+         CONTACT INFORMATION
+    =============================== -->
+    <div>
+
+        <span class="eyebrow"> PROJECT ENQUIRIES </span>
+
+        <h2>Tell us about your business.</h2>
+
+        <p>
+            Whether you need an ERP system,
+            a POS solution or an entirely new
+            application, start by describing
+            the problem.
+        </p>
+
+        <!-- Company Information -->
+        <div class="infobox">
+
+            <strong>Based in Sri Lanka</strong>
+
+            <p>
+                Business software • Consulting • Integration
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- ==============================
+         MAIN CONTACT FORM
+    =============================== -->
+    <form id="enquiry" method="post" data-download-form="project">
+
+        <!-- Name and Email Fields -->
+        <div class="fields">
+
+            <!-- Full Name -->
+            <label for="enquiry-name"> Your name
+                <input type="text" id="enquiry-name" name="name" autocomplete="name" placeholder="Full name" required >
+            </label>
+
+            <!-- Work Email -->
+            <label for="enquiry-email"> Work email
+                <input type="email" id="enquiry-email" name="email" autocomplete="email" placeholder="you@company.com" required>
+            </label>
+
+        </div>
+
+        <!-- Company Name -->
+        <label for="enquiry-company"> Company name
+            <input type="text" id="enquiry-company" name="company" autocomplete="organization" placeholder="Your company" >
+        </label>
+
+        <!-- Service Selection -->
+        <label for="enquiry-service"> What do you need?
+            <select id="enquiry-service" name="service" required>
+                <option value=""> Select a service </option>
+                <option> Enterprise &amp; operations </option>
+                <option> Customer &amp; commerce </option>
+                <option> Custom applications </option>
+                <option> Industry-specific software </option>
+                <option> Consulting &amp; security </option>
+                <option>  Not sure yet </option>
+            </select>
+        </label>
+
+        <!-- Project Details -->
+        <label for="enquiry-details"> Project details 
+            <textarea id="enquiry-details" name="details" rows="5" placeholder="Tell us about your goals and requirements…" required></textarea>
+        </label>
+
+        <!-- Submit Button -->
+        <button class="button" type="submit" disabled>
+            Download enquiry <span>↗</span>
+        </button>
+
+        <p class="form-status" role="status" id="formstatus">Preview only — no information is sent or stored.</p>
+    <noscript><p>Enable JavaScript to download your enquiry.</p></noscript>
+</form>
+
+</section>
